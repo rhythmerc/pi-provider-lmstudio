@@ -1,0 +1,16 @@
+{
+  "name": "pi-provider-lmstudio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "pi-coding-agent extension that auto-discovers LM Studio models via /api/v1/models",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "devDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@types/node": "^22.10.5"
+  }
+}
